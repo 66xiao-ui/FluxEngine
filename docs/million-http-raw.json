@@ -1,0 +1,110 @@
+[
+  {
+    "ack_ms": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "samples": 0
+    },
+    "client_result_ms": {
+      "p50": 2.9469000000000003,
+      "p95": 3.2161,
+      "p99": 3.3681,
+      "samples": 500
+    },
+    "concurrency": 1,
+    "failures": 0,
+    "jobs": 500,
+    "jobs_per_sec": 333.6629701035977,
+    "mode": "http-run-durable",
+    "seconds": 1.4985181,
+    "server_terminal_ms_wallclock": {
+      "p50": 1.0,
+      "p95": 2.0,
+      "p99": 2.0,
+      "samples": 500
+    },
+    "wal_commits": 1000
+  },
+  {
+    "ack_ms": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "samples": 0
+    },
+    "client_result_ms": {
+      "p50": 5.8492,
+      "p95": 6.8492,
+      "p99": 10.266499999999999,
+      "samples": 3000
+    },
+    "concurrency": 64,
+    "failures": 0,
+    "jobs": 3000,
+    "jobs_per_sec": 10674.982715423821,
+    "mode": "http-run-durable",
+    "seconds": 0.2810309,
+    "server_terminal_ms_wallclock": {
+      "p50": 1.0,
+      "p95": 2.0,
+      "p99": 3.0,
+      "samples": 3000
+    },
+    "wal_commits": 163
+  },
+  {
+    "ack_ms": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "samples": 0
+    },
+    "client_result_ms": {
+      "p50": 2.9325,
+      "p95": 3.0666,
+      "p99": 3.457,
+      "samples": 500
+    },
+    "concurrency": 1,
+    "failures": 0,
+    "jobs": 500,
+    "jobs_per_sec": 341.8286877675237,
+    "mode": "http-run-durable",
+    "seconds": 1.462721,
+    "server_terminal_ms_wallclock": {
+      "p50": 1.0,
+      "p95": 2.0,
+      "p99": 2.0,
+      "samples": 500
+    },
+    "wal_commits": 1000
+  },
+  {
+    "ack_ms": {
+      "p50": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "samples": 0
+    },
+    "client_result_ms": {
+      "p50": 6.0796,
+      "p95": 7.128,
+      "p99": 11.8365,
+      "samples": 3000
+    },
+    "concurrency": 64,
+    "failures": 0,
+    "jobs": 3000,
+    "jobs_per_sec": 10211.698726294817,
+    "mode": "http-run-durable",
+    "seconds": 0.2937807,
+    "server_terminal_ms_wallclock": {
+      "p50": 1.0,
+      "p95": 2.0,
+      "p99": 3.0,
+      "samples": 3000
+    },
+    "wal_commits": 163
+  }
+]

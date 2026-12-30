@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flux Engine · 前端接入演示</title><link rel="stylesheet" href="/demo.css"><script src="/demo.js" defer></script></head>
+<body><main><header><span class="eyebrow">FLUX ENGINE / LOCAL DEMO</span><h1>数据计算工作台</h1><p>浏览器只调用同源的业务后端，由业务后端安全调用引擎。演示仅接受整数统计。</p></header>
+<section class="card"><label for="numbers">测试数据（逗号分隔，最多64个整数）</label><input id="numbers" value="12,18,30,4,6,8,10,12" autocomplete="off"><div class="actions"><button id="calculate">执行计算</button><button id="resume" hidden>继续等待</button><span id="status" role="status">就绪</span></div></section>
+<section class="result card" aria-live="polite"><div class="heading"><h2>计算结果</h2><span id="mode">业务后端代理 /run</span></div><dl id="result"><div><dt>数量</dt><dd id="count">—</dd></div><div><dt>合计</dt><dd id="sum">—</dd></div><div><dt>最小值</dt><dd id="min">—</dd></div><div><dt>最大值</dt><dd id="max">—</dd></div><div><dt>均值</dt><dd id="mean">—</dd></div></dl></section>
+<section class="card"><h2>客户端耗时</h2><dl><div><dt>请求至数据收到</dt><dd id="fetch-ms">—</dd></div><div><dt>业务代理调用引擎</dt><dd id="engine-ms">—</dd></div><div><dt>JSON解析 + DOM更新</dt><dd id="render-ms">—</dd></div><div><dt>点击至展示估计</dt><dd id="visible-ms">—</dd></div></dl><p class="fine">展示估计使用两次 requestAnimationFrame 等待浏览器呈现机会；不是显示器物理发光时刻。此站是本机示例，不是线上服务。</p></section></main></body></html>

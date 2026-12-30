@@ -1,0 +1,26 @@
+# Example only. Validate CPU numbers, state paths, service user and memory before installing.
+[Unit]
+Description=FluxEngine Ultra - shared host starting profile
+After=network.target
+[Service]
+Type=simple
+User=flux
+Group=flux
+WorkingDirectory=/var/lib/flux-ultra
+StateDirectory=flux-ultra
+EnvironmentFile=/etc/flux-ultra.env
+Environment=FLUX_MODE=durable FLUX_DATA=/var/lib/flux-ultra/data-ultra
+Environment=FLUX_CPU_WORKERS=1 FLUX_IO_WORKERS=1 FLUX_HTTP_THREADS=1 FLUX_PREFETCH=8 FLUX_CPU_MESSAGE_BATCH=1
+Environment=FLUX_HTTP_JOBS_PER_SEC=2000 FLUX_HTTP_BURST_JOBS=128 FLUX_CONNECTIONS=64
+ExecStart=/opt/flux/flux-engine
+AllowedCPUs=0
+CPUQuota=75%
+CPUWeight=30
+MemoryHigh=384M
+MemoryMax=700M
+IOWeight=30
+NoNewPrivileges=yes
+Restart=on-failure
+RestartSec=5
+[Install]
+WantedBy=multi-user.target

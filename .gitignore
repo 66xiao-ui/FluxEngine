@@ -1,0 +1,26 @@
+/target/
+/data/
+/bench-data/
+/test-data/
+*.log
+
+/dist/
+
+__pycache__/
+*.pyc
+*.db
+*.sqlite*
+*.wal
+.env
+.env.local
+*.exe
+*.dll
+*.pdb
+
+# Local credentials and archives
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
