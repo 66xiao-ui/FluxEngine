@@ -93,4 +93,12 @@ Linux/macOS 同样使用 Cargo（Rust 1.89+）：`cargo build --release --locked
 ## 0.4.0-million.1
 Windows 2逻辑核百万耐久任务7.240–8.103秒；本地单浏览器汇总可见8.171秒。Linux 独立云机2逻辑核/2GiB进程虚址上限百万测试41.888–52.540秒，RSS约540–556MiB。两环境资源不同，不能把数据等同生产SLA。详见 [完整实测报告](使用规则与百万数据测试报告.md)。
 
-本项目尚未指定许可证。公开可见不等同已授予开源、复制、修改或商业分发许可；第三方依赖遵循各自许可证。
+## License / 许可证
+
+Copyright (c) 2026 66xiao-ui.
+
+FluxEngine is licensed under the [MIT License](LICENSE). SPDX: `MIT`.
+
+MIT 允许使用、二次开发、复制、修改及再分发（包括商业用途），分发时应保留原版权声明和许可文本；软件按原样提供，无担保。第三方依赖继续遵循各自的许可证和通知义务（包括其自身的 Apache-2.0 等许可）。历史测试报告中“尚未指定许可证”是历史记录，以本节及当前许可文件为准。
+
+官方标准文本：[SPDX MIT](https://spdx.org/licenses/MIT.html)。

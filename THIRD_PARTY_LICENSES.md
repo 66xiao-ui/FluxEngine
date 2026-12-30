@@ -1,6 +1,6 @@
 # Dependency license inventory
 
-Project license: not selected. This inventory describes only locally observed dependency manifest declarations, not a license grant for FluxEngine. No third-party source or binary is vendored. Check upstream license texts and notices, including transitive dependencies, before redistributing binaries.
+Project license: MIT (see LICENSE). This inventory describes only locally observed dependency manifest declarations, not a license grant for FluxEngine. No third-party source or binary is vendored. Check upstream license texts and notices, including transitive dependencies, before redistributing binaries.
 
 | Crate | Version | Declared license |
 |---|---|---|
